@@ -4,7 +4,7 @@
   "description": "Master Electron Course Code",
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node init && electron .",
     "watch": "nodemon --exec electron .",
     "debug": "electron --inspect=5858 .",
     "debug-break": "electron --inspect-brk=5858 .",
